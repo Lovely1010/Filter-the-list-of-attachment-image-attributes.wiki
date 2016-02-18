@@ -1,0 +1,1 @@
+I just filter the Image attributes of Wordpress Gallery to Display Image Hover Effect. You Can Check It On My [HD Wallpaper](http://lovelyhdwallpaper.com/) Site.
